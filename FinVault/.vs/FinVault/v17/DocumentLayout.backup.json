@@ -1,0 +1,112 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FinVault\\FinVault\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1ABBFD77-D8AD-441F-8FCF-A9716A001B76}|src\\services\\ocelot-gateway\\OcelotGateway.API\\OcelotGateway.API.csproj|d:\\finvault\\finvault\\src\\services\\ocelot-gateway\\ocelotgateway.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1ABBFD77-D8AD-441F-8FCF-A9716A001B76}|src\\services\\ocelot-gateway\\OcelotGateway.API\\OcelotGateway.API.csproj|solutionrelative:src\\services\\ocelot-gateway\\ocelotgateway.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ABBFD77-D8AD-441F-8FCF-A9716A001B76}|src\\services\\ocelot-gateway\\OcelotGateway.API\\OcelotGateway.API.csproj|d:\\finvault\\finvault\\src\\services\\ocelot-gateway\\ocelotgateway.api\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1ABBFD77-D8AD-441F-8FCF-A9716A001B76}|src\\services\\ocelot-gateway\\OcelotGateway.API\\OcelotGateway.API.csproj|solutionrelative:src\\services\\ocelot-gateway\\ocelotgateway.api\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1ABBFD77-D8AD-441F-8FCF-A9716A001B76}|src\\services\\ocelot-gateway\\OcelotGateway.API\\OcelotGateway.API.csproj|d:\\finvault\\finvault\\src\\services\\ocelot-gateway\\ocelotgateway.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1ABBFD77-D8AD-441F-8FCF-A9716A001B76}|src\\services\\ocelot-gateway\\OcelotGateway.API\\OcelotGateway.API.csproj|solutionrelative:src\\services\\ocelot-gateway\\ocelotgateway.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12E31CE8-B982-44C4-9975-22FF823B433A}|src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj|d:\\finvault\\finvault\\src\\services\\identity-service\\identityservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{12E31CE8-B982-44C4-9975-22FF823B433A}|src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj|solutionrelative:src\\services\\identity-service\\identityservice.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{12E31CE8-B982-44C4-9975-22FF823B433A}|src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj|d:\\finvault\\finvault\\src\\services\\identity-service\\identityservice.api\\identityservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{12E31CE8-B982-44C4-9975-22FF823B433A}|src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj|solutionrelative:src\\services\\identity-service\\identityservice.api\\identityservice.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "D:\\FinVault\\FinVault\\src\\services\\ocelot-gateway\\OcelotGateway.API\\ocelot.json",
+              "RelativeDocumentMoniker": "src\\services\\ocelot-gateway\\OcelotGateway.API\\ocelot.json",
+              "ToolTip": "D:\\FinVault\\FinVault\\src\\services\\ocelot-gateway\\OcelotGateway.API\\ocelot.json",
+              "RelativeToolTip": "src\\services\\ocelot-gateway\\OcelotGateway.API\\ocelot.json",
+              "ViewState": "AgIAAEUAAAAAAAAAAAAAAFEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T05:07:23.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FinVault\\FinVault\\src\\services\\ocelot-gateway\\OcelotGateway.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\services\\ocelot-gateway\\OcelotGateway.API\\appsettings.json",
+              "ToolTip": "D:\\FinVault\\FinVault\\src\\services\\ocelot-gateway\\OcelotGateway.API\\appsettings.json",
+              "RelativeToolTip": "src\\services\\ocelot-gateway\\OcelotGateway.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-05T05:07:21.17Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\FinVault\\FinVault\\src\\services\\ocelot-gateway\\OcelotGateway.API\\Program.cs",
+              "RelativeDocumentMoniker": "src\\services\\ocelot-gateway\\OcelotGateway.API\\Program.cs",
+              "ToolTip": "D:\\FinVault\\FinVault\\src\\services\\ocelot-gateway\\OcelotGateway.API\\Program.cs",
+              "RelativeToolTip": "src\\services\\ocelot-gateway\\OcelotGateway.API\\Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAuwC4AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T05:03:47.689Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\FinVault\\FinVault\\src\\services\\identity-service\\IdentityService.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\services\\identity-service\\IdentityService.API\\appsettings.json",
+              "ToolTip": "D:\\FinVault\\FinVault\\src\\services\\identity-service\\IdentityService.API\\appsettings.json",
+              "RelativeToolTip": "src\\services\\identity-service\\IdentityService.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-03T05:00:18.299Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IdentityService.API.csproj",
+              "DocumentMoniker": "D:\\FinVault\\FinVault\\src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj",
+              "RelativeDocumentMoniker": "src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj",
+              "ToolTip": "D:\\FinVault\\FinVault\\src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj",
+              "RelativeToolTip": "src\\services\\identity-service\\IdentityService.API\\IdentityService.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-03T05:00:08.488Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

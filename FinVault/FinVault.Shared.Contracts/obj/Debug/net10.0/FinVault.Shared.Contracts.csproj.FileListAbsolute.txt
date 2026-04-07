@@ -1,0 +1,11 @@
+D:\FinVault\FinVault\FinVault.Shared.Contracts\bin\Debug\net10.0\FinVault.Shared.Contracts.deps.json
+D:\FinVault\FinVault\FinVault.Shared.Contracts\bin\Debug\net10.0\FinVault.Shared.Contracts.dll
+D:\FinVault\FinVault\FinVault.Shared.Contracts\bin\Debug\net10.0\FinVault.Shared.Contracts.pdb
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\FinVault.Shared.Contracts.GeneratedMSBuildEditorConfig.editorconfig
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\FinVault.Shared.Contracts.AssemblyInfoInputs.cache
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\FinVault.Shared.Contracts.AssemblyInfo.cs
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\FinVault.Shared.Contracts.csproj.CoreCompileInputs.cache
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\FinVault.Shared.Contracts.dll
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\refint\FinVault.Shared.Contracts.dll
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\FinVault.Shared.Contracts.pdb
+D:\FinVault\FinVault\FinVault.Shared.Contracts\obj\Debug\net10.0\ref\FinVault.Shared.Contracts.dll

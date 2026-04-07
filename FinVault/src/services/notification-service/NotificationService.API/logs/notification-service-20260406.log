@@ -1,0 +1,10 @@
+[2026-04-06 00:48:39 INF] MassTransit Configured endpoint UserRegistered, Consumer: NotificationService.Infrastructure.Messaging.Consumers.UserRegisteredConsumer
+[2026-04-06 00:48:41 INF] MassTransit Configured endpoint BillGenerated, Consumer: NotificationService.Infrastructure.Messaging.Consumers.BillGeneratedConsumer
+[2026-04-06 00:48:42 INF] MassTransit Configured endpoint BillDueReminder, Consumer: NotificationService.Infrastructure.Messaging.Consumers.BillDueReminderConsumer
+[2026-04-06 00:48:42 INF] MassTransit Configured endpoint PaymentCompleted, Consumer: NotificationService.Infrastructure.Messaging.Consumers.PaymentCompletedConsumer
+[2026-04-06 00:48:42 INF] MassTransit Configured endpoint PaymentFailed, Consumer: NotificationService.Infrastructure.Messaging.Consumers.PaymentFailedConsumer
+[2026-04-06 00:48:42 INF] MassTransit Configured endpoint FraudDetected, Consumer: NotificationService.Infrastructure.Messaging.Consumers.FraudDetectedConsumer
+[2026-04-06 00:48:42 INF] MassTransit Configured endpoint CardExpirySoon, Consumer: NotificationService.Infrastructure.Messaging.Consumers.CardExpirySoonConsumer
+[2026-04-06 00:48:42 INF] MassTransit Configured endpoint RewardEarned, Consumer: NotificationService.Infrastructure.Messaging.Consumers.RewardEarnedConsumer
+[2026-04-06 00:48:48 INF] MassTransit Bus started: "rabbitmq://localhost/"
+[2026-04-06 00:54:40 WRN] LuckyPennySoftware.MediatR.License You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.

@@ -1,0 +1,17 @@
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingService.Application.csproj.AssemblyReference.cache
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingService.Application.AssemblyInfoInputs.cache
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingService.Application.AssemblyInfo.cs
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingService.Application.csproj.CoreCompileInputs.cache
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\bin\Debug\net10.0\BillingService.Application.deps.json
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\bin\Debug\net10.0\BillingService.Application.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\bin\Debug\net10.0\BillingService.Application.pdb
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\bin\Debug\net10.0\BillingService.Domain.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\bin\Debug\net10.0\FinVault.Shared.Contracts.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\bin\Debug\net10.0\FinVault.Shared.Contracts.pdb
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\bin\Debug\net10.0\BillingService.Domain.pdb
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingS.D2FB365A.Up2Date
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingService.Application.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\refint\BillingService.Application.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\BillingService.Application.pdb
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Application\obj\Debug\net10.0\ref\BillingService.Application.dll

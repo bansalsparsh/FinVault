@@ -1,0 +1,17 @@
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\bin\Debug\net10.0\PaymentService.Application.deps.json
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\bin\Debug\net10.0\PaymentService.Application.dll
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\bin\Debug\net10.0\PaymentService.Application.pdb
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\bin\Debug\net10.0\FinVault.Shared.Contracts.dll
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\bin\Debug\net10.0\PaymentService.Domain.dll
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\bin\Debug\net10.0\FinVault.Shared.Contracts.pdb
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\bin\Debug\net10.0\PaymentService.Domain.pdb
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentService.Application.csproj.AssemblyReference.cache
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentService.Application.AssemblyInfoInputs.cache
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentService.Application.AssemblyInfo.cs
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentService.Application.csproj.CoreCompileInputs.cache
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentS.03DFC2EE.Up2Date
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentService.Application.dll
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\refint\PaymentService.Application.dll
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\PaymentService.Application.pdb
+D:\FinVault\FinVault\src\services\payment-service\PaymentService.Application\obj\Debug\net10.0\ref\PaymentService.Application.dll

@@ -1,0 +1,11 @@
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\bin\Debug\net10.0\CardService.Domain.deps.json
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\bin\Debug\net10.0\CardService.Domain.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\bin\Debug\net10.0\CardService.Domain.pdb
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\CardService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\CardService.Domain.AssemblyInfoInputs.cache
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\CardService.Domain.AssemblyInfo.cs
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\CardService.Domain.csproj.CoreCompileInputs.cache
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\CardService.Domain.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\refint\CardService.Domain.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\CardService.Domain.pdb
+D:\FinVault\FinVault\src\services\card-service\CardService.Domain\obj\Debug\net10.0\ref\CardService.Domain.dll

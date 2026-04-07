@@ -1,0 +1,166 @@
+[
+  {
+    "ContainingType": "BillingService.API.Controllers.BillsController",
+    "Method": "GetBills",
+    "RelativePath": "api/billing/bills",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[FinVault.Shared.Contracts.Billing.Responses.BillResponse, FinVault.Shared.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Controllers.BillsController",
+    "Method": "GenerateBill",
+    "RelativePath": "api/billing/bills",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FinVault.Shared.Contracts.Billing.Requests.GenerateBillRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[FinVault.Shared.Contracts.Billing.Responses.BillResponse, FinVault.Shared.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Controllers.BillsController",
+    "Method": "GetBillById",
+    "RelativePath": "api/billing/bills/{id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[FinVault.Shared.Contracts.Billing.Responses.BillResponse, FinVault.Shared.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Controllers.BillsController",
+    "Method": "GetSpendingSummary",
+    "RelativePath": "api/billing/bills/summary",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[FinVault.Shared.Contracts.Billing.Responses.BillSummaryResponse, FinVault.Shared.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Controllers.BillsController",
+    "Method": "GetUpcomingBills",
+    "RelativePath": "api/billing/bills/upcoming",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[FinVault.Shared.Contracts.Billing.Responses.BillResponse, FinVault.Shared.Contracts, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Controllers.SchedulesController",
+    "Method": "SchedulePayment",
+    "RelativePath": "api/billing/schedules",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "FinVault.Shared.Contracts.Billing.Requests.SchedulePaymentRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "BillingService.API.Controllers.SchedulesController",
+    "Method": "CancelSchedule",
+    "RelativePath": "api/billing/schedules/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Guid",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[System.String, System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

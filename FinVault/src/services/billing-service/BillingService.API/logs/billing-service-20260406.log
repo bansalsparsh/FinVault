@@ -1,0 +1,19 @@
+[2026-04-06 00:48:20 INF] MassTransit Configured endpoint PaymentCompleted, Consumer: BillingService.Infrastructure.Messaging.Consumers.PaymentCompletedConsumer
+[2026-04-06 00:48:22 WRN] MassTransit PaymentCompleted.Message The FinVault.Shared.Contracts.Payment.Events.PaymentCompletedEvent message should have a public or protected default constructor. Without an available constructor, MassTransit will initialize new message instances without calling a constructor, which can lead to unpredictable behavior if the message depends upon logic in the constructor to be executed.
+[2026-04-06 00:48:40 INF] MassTransit Bus started: "rabbitmq://localhost/"
+[2026-04-06 00:49:07 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/index.html responded 200 in 1283.7522 ms
+[2026-04-06 00:49:07 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/index.js responded 200 in 33.1698 ms
+[2026-04-06 00:49:13 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/v1/swagger.json responded 200 in 54.0474 ms
+[2026-04-06 00:52:18 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/rewards responded 404 in 4820.7446 ms
+[2026-04-06 00:52:18 WRN] LuckyPennySoftware.MediatR.License You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+[2026-04-06 00:52:18 WRN] LuckyPennySoftware.MediatR.License You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+[2026-04-06 00:53:01 ERR] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/bills responded 500 in 48946.0426 ms
+[2026-04-06 00:53:01 ERR] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/bills responded 500 in 52127.6840 ms
+[2026-04-06 00:53:03 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/bills responded 200 in 44576.7887 ms
+[2026-04-06 00:53:13 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/rewards responded 404 in 4.3201 ms
+[2026-04-06 00:53:13 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/bills responded 200 in 489.6959 ms
+[2026-04-06 00:53:59 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/bills responded 200 in 924.5919 ms
+[2026-04-06 00:54:02 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/rewards responded 404 in 3.3475 ms
+[2026-04-06 00:54:06 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/bills responded 200 in 32.0157 ms
+[2026-04-06 00:54:08 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/bills responded 200 in 63.1125 ms
+[2026-04-06 00:54:08 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /api/billing/rewards responded 404 in 1.3202 ms

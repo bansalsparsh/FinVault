@@ -1,0 +1,48 @@
+[
+  {
+    "ContainingType": "NotificationService.API.Controllers.AuditController",
+    "Method": "GetAuditLogs",
+    "RelativePath": "api/notify/audit",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "entityType",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[NotificationService.Domain.Entities.AuditLog, NotificationService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  },
+  {
+    "ContainingType": "NotificationService.API.Controllers.NotificationsController",
+    "Method": "GetNotificationLogs",
+    "RelativePath": "api/notify/notifications",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "FinVault.Shared.Contracts.Common.ApiResponse\u00601[[System.Collections.Generic.List\u00601[[NotificationService.Domain.Entities.NotificationLog, NotificationService.Domain, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]], System.Private.CoreLib, Version=10.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ]
+  }
+]

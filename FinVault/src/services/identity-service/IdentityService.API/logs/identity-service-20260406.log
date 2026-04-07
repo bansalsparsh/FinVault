@@ -1,0 +1,22 @@
+[2026-04-06 00:48:22 INF] MassTransit Bus started: "rabbitmq://localhost/"
+[2026-04-06 00:48:37 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/index.html responded 200 in 2226.9580 ms
+[2026-04-06 00:48:37 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/index.js responded 200 in 43.3623 ms
+[2026-04-06 00:48:43 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP GET /swagger/v1/swagger.json responded 200 in 422.1461 ms
+[2026-04-06 00:50:04 WRN] LuckyPennySoftware.MediatR.License You do not have a valid license key for the Lucky Penny software MediatR. This is allowed for development and testing scenarios. If you are running in production you are required to have a licensed version. Please visit https://luckypennysoftware.com to obtain a valid license.
+[2026-04-06 00:50:06 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler Login attempt for bansalsparsh09@gmail.com
+[2026-04-06 00:50:18 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler User "9153dbd8-9fc0-4073-84ac-328be93969db" logged in successfully
+[2026-04-06 00:50:18 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/identity/auth/login responded 200 in 24533.4716 ms
+[2026-04-06 00:50:29 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler Login attempt for bansalsparsh09@gmail.com
+[2026-04-06 00:50:34 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler User "9153dbd8-9fc0-4073-84ac-328be93969db" logged in successfully
+[2026-04-06 00:50:34 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/identity/auth/login responded 200 in 6255.5447 ms
+[2026-04-06 00:51:13 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler Login attempt for bansalsparsh09@gmail.com
+[2026-04-06 00:51:16 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler User "9153dbd8-9fc0-4073-84ac-328be93969db" logged in successfully
+[2026-04-06 00:51:16 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/identity/auth/login responded 200 in 3404.5489 ms
+[2026-04-06 00:51:30 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler Login attempt for bansalsparsh09@gmail.com
+[2026-04-06 00:51:32 INF] IdentityService.Application.Commands.LoginUser.LoginUserCommandHandler User "9153dbd8-9fc0-4073-84ac-328be93969db" logged in successfully
+[2026-04-06 00:51:32 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/identity/auth/login responded 200 in 1831.3171 ms
+[2026-04-06 00:54:34 INF] IdentityService.Application.Commands.RegisterUser.RegisterUserCommandHandler Registering user with email bsparsh9@gmail.com
+[2026-04-06 00:54:37 INF] IdentityService.Application.Commands.RegisterUser.RegisterUserCommandHandler User "f63888dd-16a2-4bc7-99e3-266c5b881da8" registered successfully
+[2026-04-06 00:54:38 INF] Serilog.AspNetCore.RequestLoggingMiddleware HTTP POST /api/identity/auth/register responded 200 in 5010.1082 ms
+[2026-04-06 01:08:58 INF] IdentityService.Application.Commands.RegisterUser.RegisterUserCommandHandler Registering user with email bsparsh9@gmail.com
+[2026-04-06 01:09:08 WRN] IdentityService.Application.Commands.RegisterUser.RegisterUserCommandHandler Registration failed — email bsparsh9@gmail.com already exists

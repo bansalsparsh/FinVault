@@ -1,0 +1,11 @@
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\BillingService.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\BillingService.Domain.AssemblyInfoInputs.cache
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\BillingService.Domain.AssemblyInfo.cs
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\BillingService.Domain.csproj.CoreCompileInputs.cache
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\bin\Debug\net10.0\BillingService.Domain.deps.json
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\bin\Debug\net10.0\BillingService.Domain.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\bin\Debug\net10.0\BillingService.Domain.pdb
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\BillingService.Domain.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\refint\BillingService.Domain.dll
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\BillingService.Domain.pdb
+D:\FinVault\FinVault\src\services\billing-service\BillingService.Domain\obj\Debug\net10.0\ref\BillingService.Domain.dll

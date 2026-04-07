@@ -1,0 +1,17 @@
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\bin\Debug\net10.0\CardService.Application.deps.json
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\bin\Debug\net10.0\CardService.Application.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\bin\Debug\net10.0\CardService.Application.pdb
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\bin\Debug\net10.0\CardService.Domain.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\bin\Debug\net10.0\FinVault.Shared.Contracts.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\bin\Debug\net10.0\FinVault.Shared.Contracts.pdb
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\bin\Debug\net10.0\CardService.Domain.pdb
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardService.Application.csproj.AssemblyReference.cache
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardService.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardService.Application.AssemblyInfoInputs.cache
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardService.Application.AssemblyInfo.cs
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardService.Application.csproj.CoreCompileInputs.cache
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardServ.2A892660.Up2Date
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardService.Application.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\refint\CardService.Application.dll
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\CardService.Application.pdb
+D:\FinVault\FinVault\src\services\card-service\CardService.Application\obj\Debug\net10.0\ref\CardService.Application.dll
